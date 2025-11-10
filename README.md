@@ -26,11 +26,7 @@ Tech stack
 - React
 - CSS (see project for exact setup: Tailwind / CSS Modules / global CSS)
 
-Screenshots / Demo
-Replace these with actual files or a live demo link:
-- docs/screenshot-1.png
-- docs/screenshot-2.png
-Live demo: TODO (if you deploy)
+Live demo: https://tri-gardening-rho.vercel.app/
 
 Getting started
 
